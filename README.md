@@ -37,13 +37,7 @@ The Finance Assistant is built using a **multi-agent architecture** with Google 
 - The **investment_plan_agent** uses Google's built-in **Google Search** tool to retrieve live financial information such as FD interest rates, stock prices, and financial news.
 - The final response is returned to the user after combining personal finance data with live web information.
 
-<p align="center">
-  <img src="finance_assistant_agent_architecture.png"
-       alt="Finance Assistant Agent Architecture"
-       width="900">
-</p>
-
-* [ ] 
+  * [ ] 
       ![1783518388378](image/README/1783518388378.png)
 
 # Request Flow
